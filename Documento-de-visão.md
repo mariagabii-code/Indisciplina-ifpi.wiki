@@ -3,9 +3,16 @@ Delimitar as características do projeto. Descrever do que se trata, deixando cl
 
 # 2. Problema
 ## 2.1 Instrução do Problema
+|     |      |     
+|---|---|
+| O problema é | descrevendo o problema|
+| O que acontece | descrever o que afeta, quem afeta.|
+| O impacto do problema é | que " prejuízos" causa. |
+| Uma solução seria | descreva a sua solução. |
 
 
 ## 2.2 Problemas a serem resolvidos
+| Problema | Descrição |
 
 # 3. Descrição Da Parte Interessada e do Usuário
 
