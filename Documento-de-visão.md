@@ -12,6 +12,8 @@ Delimitar as características do projeto. Descrever do que se trata, deixando cl
 
 
 ## 2.2 Problemas a serem resolvidos
+|      |      |
+|---|---|
 | Problema | Descrição |
 
 # 3. Descrição Da Parte Interessada e do Usuário
