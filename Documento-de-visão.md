@@ -24,41 +24,54 @@ O problema está no modo como o documento que comprova a infração cometida pel
 |      |      |
 |---|---|
 | Problema | Descrição |
-|Demora da infração chegar ao pai.| As infrações demoram muito até ao pai do aluno saber da possível penalidade e até lá outra infração será documentada 
- Muita burocracia                    amontoando uma papelada.
- Muita demanda de infrações uma perto da outra.|
+|Demora da infração chegar ao pai.| As infrações demoram muito até ao pai do aluno saber da possível penalidade e até lá outra infração será documentada|
+|Muita burocracia                 |  amontoando uma papelada.|
+| Muita demanda de infrações uma perto da outra.| pelo fato da demora, as outras infrações vão chegando.|
 
 # 3. Descrição Da Parte Interessada 
 |       |       |
 |---|---|
 | Parte Interessada | Descrição |
-
+|Coordenador| O coordenador terá acesso total.|
+| Demais setores| Poderão ver a documentação e receberem chamadas.|
+| Os pais| Serão notificados da reunião|
+| Equipe pedagógica| Poderá ver a documentação.|
 ## 3.1 Usuários
 |       |        |
 |---|---|
 | Usuário | Descrição |
-
+| Coordenador| O coordenador verá tudo e poderá usar tudo.|
+| Setores| Verão e poderão tirar dúvidas por chat e saberão da situação e se prepararão para dar continuidade ao processo quando chegarem neles.|
+|Pais| serão notificados |
 # 4.  Visão Geral do Produto
-
+Este software terá o objetivo de controlar as situações acadêmicas de forma mais rápida.
 ## 4.1 Perspectiva do Produto
-
+Ele vai funcionar como um complemento para que o coordenador não fique sobrecarregado e as demandas sejam resolvidas rapidamente.
 ## 4.2 Resumo dos Recursos
-
+O sistema permitiria o registro, acompanhamento, controle e troca de comunicação quanto as documentações.
 # 5. Recursos do Produto(Funcionalidades)
 |         |         |
 |---|---|
 |Recursos |Descrição|
-|Registrar ocorrência|
-|Notificar|
-
+|Registrar ocorrência| O coordenador poderá registrar as ocorrências.|
+|Notificar| Os pais seriam notificados da situação.|
+| Controle| O coordenador poderia ter o controle do andamento quanto aos demais setores.|
+| Comunicação| Os setores poderiam se comunicar com o coordenador e tirar dúvidas.|
 # 6. Restrições
+Poderia demorar ser desenvolvido por falta de orçamento, pelo tempo pois o sistema precisaria ser concluído rápido por ser uma necessidade urgente e só funcionaria conectado a uma rede.
+
 ## 6.1 Restrições de Design
-
+Sua interface deve funcionar não só em notebooks mas também em celulares, terá regras quanto a acessibilidade, nem todos podem acessar todas as funções, tem que ser um sistema simples.
 ## 6.2 Restrições de Segurança 
-
+Os dados daqueles que acessam devem ser criptografados, só é acessado por CPF e senha, restrições às funções dependendo de quem acessa, exceto o coordenador.
 ## 6.3 Restrições de Metodologia(Processos e Ferramentas)
 
 # 7. Fluxo do Processo
+O coordenador identifica o tipo de infração
+A infração é registrada no sistema e os setores poderão a documentação
+os setores farão chamadas ao coordenador quanto a documentação para agilizarem o processo quando chegarem a elas
+O coordenador fará o controle do andamento, da quantidade de infrações por cada aluno.
+
 
 
 
