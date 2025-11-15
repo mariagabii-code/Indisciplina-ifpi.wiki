@@ -24,10 +24,9 @@ O problema está no modo como o documento que comprova a infração cometida pel
 |      |      |
 |---|---|
 | Problema | Descrição |
-|A alta demanda de 
-infrações e levando 
-muito tempo para a
-punição ser executada|
+|Demora da infração chegar ao pai.| As infrações demoram muito até ao pai do aluno saber da possível penalidade e até lá outra infração será documentada 
+ Muita burocracia                    amontoando uma papelada.
+ Muita demanda de infrações uma perto da outra.|
 
 # 3. Descrição Da Parte Interessada 
 |       |       |
