@@ -24,6 +24,10 @@ O problema está no modo como o documento que comprova a infração cometida pel
 |      |      |
 |---|---|
 | Problema | Descrição |
+|A alta demanda de 
+infrações e levando 
+muito tempo para a
+punição ser executada|
 
 # 3. Descrição Da Parte Interessada 
 |       |       |
