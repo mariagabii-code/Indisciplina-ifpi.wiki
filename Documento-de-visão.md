@@ -1,6 +1,6 @@
 # 1. Escopo do Projeto
 Delimitar as características do projeto. Descrever do que se trata, deixando claro o contexto abordado.
-Poderíamos ter um software que tanto coordenação, professores, diretoria e os pais tivessem acesso. Cada um com um nível de acesso limitado de acordo com quem está acessando, o coordenador ficaria com todo o acesso total do sistema. o sistema poderia comunicar pelo e-mail quem acessa através do CPF do usuário, e caso o aluno menor de idade tentasse acesso, o pai seria notificado imediatamente que o filho tentou acesso. 
+Poderíamos ter um software que tanto coordenação, professores, diretoria e os pais tivessem acesso. Cada um com um nível de acesso limitado de acordo com quem está acessando, o coordenador ficaria com todo o acesso total do sistema. O sistema poderia comunicar pelo e-mail quem acessa através do CPF do usuário, e caso o aluno menor de idade tentasse acesso, o pai seria notificado imediatamente que o filho tentou acesso. 
 
 # 2. Problema
 O problema está no modo como o documento que comprova a infração cometida pelo estudante chega até aos pais, caso o mesmo seja menor de idade. Demora muito tempo até que este documento tenha a assinatura tanto do pai como da diretoria do IFPI e tanto a coordenação fica sobrecarregada com tantos papeis, com tantas infrações para organizar, para depois ser colocado no SUAP onde o aluno pecou e quantas vezes e assim o aluno ser penalizado. 
@@ -12,7 +12,7 @@ O problema está no modo como o documento que comprova a infração cometida pel
 |         |        |
 |---|---|
 | O que acontece | descrever o que afeta, quem afeta.|
-|A coordenação é responsável pelas infrações cometidas em sala de aula e precisa colocar no SUAP a infração cometida, imprimir esta documentação, levar à diretoria para o mesmo ser assinado e a partir daí está documentação ser entregue ao aluno para o mesmo entregar ao pai e ele comparecer a reunião para ser informado do ocorrido e na sala que acontece á reunião, um ATA é escrita de toda a reunião.| Essa demora e acúmulo de infrações afeta tanto o coordenador que fica sobrecarregado e tanto o pai do aluno que quando recebe depois de um tempo questiona o por que não o avisaram antes quando recebe uma segunda infração pois o mesmo não haveria sido notificado nem da primeira vez ainda avisando que se houvesse uma segunda vez a punição ocorreria.|
+|A coordenação é responsável pelas infrações cometidas em sala de aula e precisa colocar no SUAP a infração cometida, imprimir esta documentação, levar à diretoria para o mesmo ser assinado e a partir daí está documentação ser entregue ao aluno para o mesmo entregar ao pai e ele comparecer a reunião para ser informado do ocorrido e na sala que acontece à reunião, um ATA é escrita de toda a reunião.| Essa demora e acúmulo de infrações afeta tanto o coordenador que fica sobrecarregado e tanto o pai do aluno que quando recebe depois de um tempo questiona o por que não o avisaram antes quando recebe uma segunda infração pois o mesmo não haveria sido notificado nem da primeira vez ainda avisando que se houvesse uma segunda vez a punição ocorreria.|
 |          |           |
 |---|---|
 | O impacto do problema é | que " prejuízos" causa. |
@@ -20,7 +20,7 @@ O problema está no modo como o documento que comprova a infração cometida pel
 |          |          |
 |---|---|
 | Uma solução seria | descreva a sua solução. |
-|A solução estaria na criação de um software.| O software proposto teria acesso total da coordenação para a formulação da documentação de forma on-line. Os pais, diretoria, equipe pedagógica e professores o usariam de forma limitada , cada um com sua função nesta documentação. Por lá a coordenação poderia fazer chamadas até cada um destes setores, e cada um seria informado do caso respectivo do aluno e depois que passar por cada setor, o pai receberia uma notificação no app informando do ocorrido e o mesmo precisaria chegar seu e-mail para ver uma simples documentação que fala da mesma coisa e o informando receberia uma documentação da infração para assinar. Logo após assinar, o pai informaria por um botão que foi feito, foi assinado, assim garantindo para a coordenação que o pai realmente recebeu a documentação. E assim, o coordenador poderia elaborar sua reunião e lá nesta reunião ele informaria ao pai que se caso ocorrer uma próxima vez, o aluno será penalizado.|
+|A solução estaria na criação de um software.| O software proposto teria acesso total da coordenação para a formulação da documentação de forma on-line. Os pais, diretoria, equipe pedagógica e professores o usariam de forma limitada , cada um com sua função nesta documentação. Por lá a coordenação poderia fazer chamadas até cada um destes setores, e cada um seria informado do caso respectivo do aluno e depois que passar por cada setor, o pai receberia uma notificação no app informando do ocorrido e o mesmo precisaria checar seu e-mail para ver uma simples documentação que fala da mesma coisa e o informando que receberia uma documentação da infração para assinar. Logo após assinar, o pai informaria por um botão que foi feito, foi assinado, assim garantindo para a coordenação que o pai realmente recebeu a documentação. E assim, o coordenador poderia elaborar sua reunião e lá nesta reunião ele informaria ao pai que se caso ocorrer uma próxima vez, o aluno será penalizado.|
 
 
 ## 2.2 Problemas a serem resolvidos
@@ -45,13 +45,13 @@ O problema está no modo como o documento que comprova a infração cometida pel
 | Usuário | Descrição |
 | Coordenador| O coordenador verá tudo e poderá usar tudo.|
 | Setores| Verão e poderão tirar dúvidas por chat e saberão da situação e se prepararão para dar continuidade ao processo quando chegarem neles.|
-|Pais| serão notificados |
+|Pais| serão notificados, e poderia usar um botão para confirmar que recebeu no e-mail. |
 # 4.  Visão Geral do Produto
 Este software terá o objetivo de controlar as situações acadêmicas de forma mais rápida.
 ## 4.1 Perspectiva do Produto
 Ele vai funcionar como um complemento para que o coordenador não fique sobrecarregado e as demandas sejam resolvidas rapidamente.
 ## 4.2 Resumo dos Recursos
-O sistema permitiria o registro, acompanhamento, controle e troca de comunicação quanto as documentações.
+O sistema permitiria o registro, acompanhamento, controle, troca de comunicação quanto as documentações e botões de confirmação.|
 # 5. Recursos do Produto(Funcionalidades)
 |         |         |
 |---|---|
@@ -60,6 +60,7 @@ O sistema permitiria o registro, acompanhamento, controle e troca de comunicaç�
 |Notificar| Os pais seriam notificados da situação.|
 | Controle| O coordenador poderia ter o controle do andamento quanto aos demais setores.|
 | Comunicação| Os setores poderiam se comunicar com o coordenador e tirar dúvidas.|
+|Botão| O pai poderia clicar assim confirmando que já sabe da situação.|
 # 6. Restrições
 Poderia demorar ser desenvolvido por falta de orçamento, pelo tempo pois o sistema precisaria ser concluído rápido por ser uma necessidade urgente e só funcionaria conectado a uma rede.
 
@@ -68,6 +69,7 @@ Sua interface deve funcionar não só em notebooks mas também em celulares, ter
 ## 6.2 Restrições de Segurança 
 Os dados daqueles que acessam devem ser criptografados, só é acessado por CPF e senha, restrições às funções dependendo de quem acessa, exceto o coordenador.
 ## 6.3 Restrições de Metodologia(Processos e Ferramentas)
+Deveria ser implementado em uma linguagem fácil, ser concluído rapidamente de acordo com a coordenação, ter que ver se tem todos os recursos para criá-lo e usa-lo, ver as limitações, todas as etapas do projeto devem ser documentadas.
 
 # 7. Fluxo do Processo
 O coordenador identifica o tipo de infração
