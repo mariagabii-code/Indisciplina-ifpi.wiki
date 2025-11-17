@@ -61,17 +61,20 @@ O sistema permitiria o registro, acompanhamento, controle, troca de comunicaçã
 | Controle| O coordenador poderia ter o controle do andamento quanto aos demais setores.|
 | Comunicação| Os setores poderiam se comunicar com o coordenador e tirar dúvidas.|
 |Botão| O pai poderia clicar assim confirmando que já sabe da situação.|
-# 6. Restrições
+# 6. Casos de Uso
+## 6.1 Diagramas de Caso de Uso
+## 6.2 Fluxos de Caso de Uso 
+# 7. Restrições
 Poderia demorar ser desenvolvido por falta de orçamento, pelo tempo pois o sistema precisaria ser concluído rápido por ser uma necessidade urgente e só funcionaria conectado a uma rede.
 
-## 6.1 Restrições de Design
+## 7.1 Restrições de Design
 Sua interface deve funcionar não só em notebooks mas também em celulares, terá regras quanto a acessibilidade, nem todos podem acessar todas as funções, tem que ser um sistema simples.
-## 6.2 Restrições de Segurança 
+## 7.2 Restrições de Segurança 
 Os dados daqueles que acessam devem ser criptografados, só é acessado por CPF e senha, restrições às funções dependendo de quem acessa, exceto o coordenador.
-## 6.3 Restrições de Metodologia(Processos e Ferramentas)
+## 7.3 Restrições de Metodologia(Processos e Ferramentas)
 Deveria ser implementado em uma linguagem fácil, ser concluído rapidamente de acordo com a coordenação, ter que ver se tem todos os recursos para criá-lo e usa-lo, ver as limitações, todas as etapas do projeto devem ser documentadas.
 
-# 7. Fluxo do Processo
+# 8. Fluxo do Processo
 O coordenador identifica o tipo de infração
 A infração é registrada no sistema e os setores poderão a documentação
 os setores farão chamadas ao coordenador quanto a documentação para agilizarem o processo quando chegarem a elas
