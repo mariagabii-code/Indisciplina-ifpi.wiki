@@ -56,11 +56,10 @@ O sistema permitiria o registro, acompanhamento, controle, troca de comunicaçã
 |         |         |
 |---|---|
 |Recursos |Descrição|
-|Registrar ocorrência| O coordenador poderá registrar as ocorrências.|
-|Notificar| Os pais seriam notificados da situação.|
-| Controle| O coordenador poderia ter o controle do andamento quanto aos demais setores.|
-| Comunicação| Os setores poderiam se comunicar com o coordenador e tirar dúvidas.|
-|Botão| O pai poderia clicar assim confirmando que já sabe da situação.|
+|Manter a infração| O coordenador terá total poder de manutenção do documento da infração e antes dele passar a documentação adiante, avisar os setores por uma notificação também por e-mail, relatando brevemente sobre o respectivo aluno e seu caso.|
+|Avisar da ocorrência| Pais ou responsáveis receberão uma notificação por e-mail.|
+|Visualizar a tramitação da infração| O coordenador pode controlar o fluxo da documentação.|
+|Confirmar ciência da infração| O pai poderia clicar em um botão confirmando que já sabe da situação e que precisaria comparecer à escola.|
 # 6. Casos de Uso
 ## 6.1 Diagramas de Caso de Uso
 ## 6.2 Fluxos de Caso de Uso 
