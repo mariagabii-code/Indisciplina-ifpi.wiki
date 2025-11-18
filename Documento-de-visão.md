@@ -1,9 +1,9 @@
 # 1. Escopo do Projeto
 Delimitar as características do projeto. Descrever do que se trata, deixando claro o contexto abordado.
-Poderíamos ter um software que tanto coordenação, professores, diretoria e os pais tivessem acesso. Cada um com um nível de acesso limitado de acordo com quem está acessando, o coordenador ficaria com todo o acesso total do sistema. O sistema poderia comunicar pelo e-mail quem acessa através do CPF do usuário, e caso o aluno menor de idade tentasse acesso, o pai seria notificado imediatamente que o filho tentou acesso. 
+Um futuro software em que os setores da Instituição, coordenação e pais tivessem acesso, cada um com um nível de acesso limitado, exceto pela coordenação que teria total acesso e assim trazendo leveza ao trabalho da coordenação. Este sistema mandaria um e-mail comunicando à coordenação quem estaria acessando, através de CPF e senha do usuário. Se caso o aluno tentasse de alguma forma acessar o sistema com seu próprio CPF ou usando o do pai, o sistema captaria e mandaria um e-mail ao responsável pelo aluno informando da tentativa de acesso.  
 
 # 2. Problema
-O problema está no modo como o documento que comprova a infração cometida pelo estudante chega até aos pais, caso o mesmo seja menor de idade. Demora muito tempo até que este documento tenha a assinatura tanto do pai como da diretoria do IFPI e tanto a coordenação fica sobrecarregada com tantos papeis, com tantas infrações para organizar, para depois ser colocado no SUAP onde o aluno pecou e quantas vezes e assim o aluno ser penalizado. 
+Existe uma demora até que os pais ou responsáveis pelo aluno fiquem cientes da situação de infração na qual o aluno está envolvido. A coordenação fica sobrecarregada, pois a mesma precisa colocar no SUAP as infrações e quais seus tipos, montar a papelada que futuramente será uma pilha de papeladas de infrações cometidas pelos alunos pois enquanto esta tramitação ocorre e volte nas mãos da coordenação, já acontece outra infração até mesmo do mesmo aluno. Com tudo isto, os pais ou responsáveis podem contestar sobre a penalidade na reunião dizendo que não foram avisados de nenhum aviso informando que se seu filho(a) cometesse mais uma infração, seria penalizado. 
 ## 2.1 Instrução do Problema
 |     |      |     
 |---|---|
