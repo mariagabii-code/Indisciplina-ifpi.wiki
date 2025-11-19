@@ -35,11 +35,11 @@ Existe uma demora até que os pais ou responsáveis pelo aluno fiquem cientes da
 Dentro das partes interessadas e os usuários estão a coordenação, equipe pedagógica, diretoria de ensino e os pais.
 ## 3.1 Resumo das partes interessadas
 |       |        |
-|---|---|---|
+|---|---|
 | Nome | Descrição | Função|
 | Equipe pedagógica| A equipe é um setor importante neste papel, a mesma ficaria sabendo do ocorrido de forma mais rápida| A equipe seria avisada quando o coordenador quisesse sobre a situação e assim quando fosse chegar até ela, a mesma executaria sua função neste papel.|
 | Diretoria| A diretoria é mais importante ainda para que a punição ocorra futuramente.| A diretoria também seria avisada da situação e quando a documentação chegasse até ela para que a mesma venha a assinar, ela já saberia do que se trataria.|
-|Pais| Os pais teriam conhecimento com mais rapidez sobre a situação do filho(a) | Os pais seriam notificados, veriam o e-mail e já estariam prontos para assinar a documentação e comparecer à reunião.||
+|Pais| Os pais teriam conhecimento com mais rapidez sobre a situação do filho(a) | Os pais seriam notificados, veriam o e-mail e já estariam prontos para assinar a documentação e comparecer à reunião.|
 ## 3.2 Resumo dos Usuários
 Aqui abaixo há uma descrição simples do usuário que realmente usaria o sistema.
 |         |          |
