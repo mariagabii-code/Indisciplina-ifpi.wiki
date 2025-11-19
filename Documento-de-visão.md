@@ -34,8 +34,8 @@ Existe uma demora até que os pais ou responsáveis pelo aluno fiquem cientes da
 # 3. Descrição Da Parte Interessada e do Usuário
 Dentro das partes interessadas e os usuários estão a coordenação, equipe pedagógica, diretoria de ensino e os pais.
 ## 3.1 Resumo das partes interessadas
-|       |        |
-|---|---|
+|       |        |         |
+|---|---|---|
 | Nome | Descrição | Função|
 | Equipe pedagógica| A equipe é um setor importante neste papel, a mesma ficaria sabendo do ocorrido de forma mais rápida| A equipe seria avisada quando o coordenador quisesse sobre a situação e assim quando fosse chegar até ela, a mesma executaria sua função neste papel.|
 | Diretoria| A diretoria é mais importante ainda para que a punição ocorra futuramente.| A diretoria também seria avisada da situação e quando a documentação chegasse até ela para que a mesma venha a assinar, ela já saberia do que se trataria.|
