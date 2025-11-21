@@ -64,7 +64,7 @@ Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo
 |Confirmar ciência da infração| O pai poderia clicar em um botão confirmando que já sabe da situação e que precisaria comparecer à escola, pois nada garantiria que o pai recebeu a documentação pelo aluno.|
 # 6. Casos de Uso
 ## 6.1 Diagramas de Caso de Uso
-![Diagrama de Caso de Uso](Diagrama%20do%20software.png)
+![Diagrama](
 
 ## 6.2 Fluxos de Caso de Uso 
 # 7. Restrições
@@ -78,7 +78,7 @@ Dados de quem acessa precisam ser criptografados, nem todos acessam certas regi�
 Todas as etapas do projeto precisam ser documentadas, feitas no papel para depois serem implementadas, sua implementação seria em uma linguagem fácil para não perder tanto tempo em sua criação justamente pela necessidade de seu uso e o coordenador terá acesso total.
 
 # 8. Fluxo do Processo
-O coordenador toma conhecimento da infração e a identifica, faz o registro da mesma, os setores saberão da situação, o coordenador terá total controle da tramitação da documentação e de sua quantidade, principalmente se feita por o mesmo aluno e a equipe pedagógica por fim avisaria ao pai enviando por e-mal e whatsapp o documento breve formulado pela coordenação.![alt](url)
+O coordenador toma conhecimento da infração e a identifica, faz o registro da mesma, os setores saberão da situação, o coordenador terá total controle da tramitação da documentação e de sua quantidade, principalmente se feita por o mesmo aluno e a equipe pedagógica por fim avisaria ao pai enviando por e-mal e whatsapp o documento breve formulado pela coordenação.!
 
 
 
