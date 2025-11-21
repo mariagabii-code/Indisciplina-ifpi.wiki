@@ -69,6 +69,7 @@ A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
 
 
 ## 6.2 Fluxos de Caso de Uso 
+A coordenação mantém a infração no sistema, ele com ajuda do sistema faz o cadastro do aluno e o próprio sistema revela qual a infração cometida, identifica qual tipo de advertência o aluno dever receber. A coordenação faz o registro desta ocorrência no SUAP com suas descrições. Neste momento, o coordenador faz o envio de um documento breve relatando que aluno cometeu tal infração para a diretoria geral, a de ensino e equipe pedagógica. Todos estes setores saberiam da situação e os mesmos já se preparavam para quando o documento oficial que relata a situação chegassem a eles, não demorariam em executar seus papéis. Quando a equipe pedagógica recebesse o documento breve enviado pela coordenação, ela o enviaria ao pai/responsável avisando assim da ocorrência e o pai/responsável do aluno confirmaria ciência da infração através de um botão do software e o coordenador saberia que o documento realmente foi entregue ao pai e que ele está ciente e não haveria como dizer que não sabia da situação. E a todo momento, o coordenador visualizaria a tramitação da documentação.
 
 # 7. Restrições
 O sistema só funcionaria com acesso a internet, não seria um software complicado de usar mais sim simples pois o problema precisa ser solucionado o mais rápido possível.
