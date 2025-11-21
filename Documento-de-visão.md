@@ -65,6 +65,7 @@ Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo
 # 6. Casos de Uso
 ## 6.1 Diagramas de Caso de Uso
 ![Diagrama](
+<i
 
 ## 6.2 Fluxos de Caso de Uso 
 # 7. Restrições
