@@ -59,9 +59,13 @@ Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo
 |Recursos |Descrição|
 |Manter a infração| O coordenador terá total poder de manutenção do documento da infração e saberia seu tipo através do sistema e antes dele passar a documentação adiante, o sistema avisaria os setores com notificação também por e-mail, relatando brevemente sobre o respectivo aluno e seu caso.|
 |Receber documento breve| Diretoria geral, diretoria de ensino, e equipe pedagógica|
-|Avisar da ocorrência| Pais ou responsáveis receberão uma notificação por e-mail e uma mensagem de texto por whatsapp.|
+|Avisar da ocorrência| Pais ou responsáveis receberão uma notificação por e-mail e uma mensagem de texto por whatsapp feita pela equipe pedagógica.|
 |Visualizar a tramitação da infração| O coordenador pode controlar o fluxo da documentação.|
-|Confirmar ciência da infração| O pai poderia clicar em um botão confirmando que já sabe da situação e que precisaria comparecer à escola, pois nada garantiria que o pai recebeu a documentação pelo aluno.|
+|Confirmar ciência da infração| O pai poderia clicar em um botão confirmando que já sabe da situação e que precisaria comparecer à escola, pois nada garantiria que o pai recebeu a documentação pelo aluno e aluno também poderá confirmar se também está ciente.|
+|Dar feedback| O coordenador dará o feedback da situação do aluno ao professor que relatou o que aconteceu|
+|Orientar Aluno| O coordenador fará a orientação ao aluno caso veja que somente uma orientação pode resolver em vez de uma penalidade aplicada.|
+|Relatar Ocorrência| O professor(a) fará um relatório de uma infração cometida do aluno ao coordenador|
+|Receber feedback| O professor(a) receberá um feedback da coordenação informando se a situação já foi resolvida.|
 # 6. Casos de Uso
 A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
 ## 6.1 Diagramas de Caso de Uso
