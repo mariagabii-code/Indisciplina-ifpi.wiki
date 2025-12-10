@@ -69,7 +69,7 @@ Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo
 # 6. Casos de Uso
 A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
 ## 6.1 Diagramas de Caso de Uso
-![Diagrama](https://github.com/mariagabii-code/Indisciplina-ifpi/blob/main/Caso%20de%20uso%20software.png)
+![Diagrama](https://github.com/mariagabii-code/Indisciplina-ifpi/blob/main/Diagrama%20do%20Software.png)
 
 
 
