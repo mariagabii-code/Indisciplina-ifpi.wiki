@@ -68,8 +68,10 @@ Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo
 |Receber feedback| O professor(a) receberá um feedback da coordenação informando se a situação já foi resolvida.|
 # 6. Casos de Uso
 A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
-## 6.1 Diagramas de Caso de Uso
-![Diagrama](https://github.com/mariagabii-code/Indisciplina-ifpi/blob/main/Diagrama%20do%20Software.png)
+## 6.1 Diagramas de Caso
+<img width="655" height="754" alt="Caso de uso software2 drawio" src="https://github.com/user-attachments/assets/78e74d4f-9aa1-4320-b9fc-5e4f84c0b8d9" />
+ de Uso
+
 
 
 
