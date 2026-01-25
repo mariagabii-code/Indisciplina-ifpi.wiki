@@ -2,10 +2,8 @@
 O modelo de classes foi projetado para representar as principais entidades e seus relacionamentos no processo de gestão de infrações. A estrutura utiliza herança (Generalização) para agrupar papéis de usuários e associações para conectar as diferentes partes do fluxo, desde o registro da infração até sua conclusão.
 
 # 2. Diagrama de Classes
-[diagramaclassemodificado.drawio](https://github.com/user-attachments/files/24846921/diagramaclassemodificado.drawio)
 
-
-[diagramaclassemodificado.drawio](https://github.com/user-attachments/files/24846921/diagramaclassemodificado.drawio)
+[diagramaclassemodificado.drawio](https://github.com/user-attachments/files/24847007/diagramaclassemodificado.drawio)
 
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
