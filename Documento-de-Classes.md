@@ -3,7 +3,8 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo.
-https://github.com/mariagabii-code/Indisciplina-ifpi/commit/2eecfc24ced13e3285a151cab08f2c838cd47cf1
+
+[Uploading diagramaclassemodificado.drawio…]()
 
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
