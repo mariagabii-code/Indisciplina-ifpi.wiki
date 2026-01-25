@@ -3,7 +3,8 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 # 2. Diagrama de classes
 Segue abaixo o diagrama de classes.
-<img width="761" height="996" alt="diagramaclassemodificado1 drawio" src="https://github.com/user-attachments/assets/e9700d3d-9d3f-452f-ab67-ddfa2c5ee524" />
+
+<img width="761" height="996" alt="diagramaclassemodificado2 drawio" src="https://github.com/user-attachments/assets/e41461c1-5457-4bb0-b494-e7373f4dba4e" />
 
 
 # 3. Catálogo de Classes
