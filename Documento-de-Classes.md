@@ -3,7 +3,7 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 # 2. Diagrama de classes
 Segue abaixo o diagrama de classes.
-<img width="331" height="416" alt="image" src="https://github.com/user-attachments/assets/e5051d51-a5ed-4239-a6fb-2f414b825f41" />
+(https://app.diagrams.net/#G1JelasIJ4o9qkYiCZ4ujb-gHT5Hcb-Sqz#%7B%22pageId%22%3A%22Y_GLNvYP_qCBN_oNulwE%22%7D)
 
 
 
