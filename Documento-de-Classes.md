@@ -2,7 +2,11 @@
 O modelo de classes foi projetado para representar as principais entidades e seus relacionamentos no processo de gestão de infrações. A estrutura utiliza herança (Generalização) para agrupar papéis de usuários e associações para conectar as diferentes partes do fluxo, desde o registro da infração até sua conclusão.
 
 # 2. Diagrama de classes
-![diagramamodificado](https://github.com/mariagabii-code/Indisciplina-ifpi/blob/6a0c27047d668ee1564fd8100efb77dfccd9ced9/diagramaclassemodificado.png)
+Segue abaixo o diagrama de classes.
+<img width="331" height="416" alt="image" src="https://github.com/user-attachments/assets/e5051d51-a5ed-4239-a6fb-2f414b825f41" />
+
+
+
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
 
