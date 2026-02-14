@@ -68,11 +68,12 @@ Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo
 |Receber feedback| O professor(a) receberá um feedback da coordenação informando se a situação já foi resolvida.|
 # 6. Casos de Uso
 A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
-## 6.1 Diagramas de Caso
-<img width="655" height="754" alt="Caso de uso software2 drawio" src="https://github.com/user-attachments/assets/78e74d4f-9aa1-4320-b9fc-5e4f84c0b8d9" />
- de Uso
+## 6.1 Diagramas de Caso De Uso
+
+ 
 
 
+<img width="754" height="968" alt="CasosDeUso drawio" src="https://github.com/user-attachments/assets/64c2c14b-c289-4832-bddc-036b83cd18df" />
 
 
 ## 6.2 Fluxos de Caso de Uso 
