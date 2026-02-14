@@ -63,7 +63,15 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Sistema| atualizacoes| String(20)| Mostra a atualização do sistema usado|------|
 |Sistema|guardar_dados|Boolean| Guarda os dados|---------|
 |Sistema|registroPenalidade|String(50)|Registro da penalidade no sistema.|--------|
+|Notificacao|Id_notificacao| Int| Identificacao da notificacao para melhor controle.|Obrigatório|
+|Notificacao|Data|date| Mostra a data da notificacao enviada ao pai/responsável.| Obrigatório|
+|Notificacao| Mensagem| String(1000)| Mensagem enviada para notificar ao pai/responsável da infração cometida pelo aluno| Obrigatório|
+|Notificacao| Status |Booleano| revela o status da notificacao enviada ao pai, se foi recebida ou não. Isso garantiria o aviso ao pai.| Obrigatório|
 |Historico|dadosAnteriores| String(100)|Mostra histórico do aluno para consulta caso seja necessário.|-------|
+|Tipo Infracao | IdTipoInfracao| Int| Identificacao do tipo da infracao cometida| Obrigatório|
+|Tipo Infracao| nome| String(50)| Mostra a infracao cometida| Obrigatório|
+|Tipo Infracao| Descricao| String(100)| Descreve de forma detalhada o tipo de Infracao cometida|Obrigatório|
+|Tipo infracao| Gravidade| String(50) | Revela a gravidade do tipo de infracao cometida|Opcional|
 |Infracao|descricaoInfracao|String(50)| Descreve a infração que o aluno veio a cometer.|------|
 |Infracao|dataInfracao|Date|Data da infração cometida pelo aluno para um controle melhor de quando cada situação ocorreu.|------|
 |Infracao|tipoInfracao|String(20)| Revela o tipo de infração.|------|
