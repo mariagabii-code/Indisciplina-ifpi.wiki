@@ -20,7 +20,7 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 | Assinatura | Classe inteiramente relacionada a área da assinatura no sistema.| IdAssinatura, Responsavel.|
 |Evidencias| Classe responsável por fornecer provas suficientes para que a penalidade seja aplicada corretamente.| anexarEvidencias.|
 |Sistema| Classe que representa o sistema como um todo que será criado para facilitar as tramitações das infrações e a execução das penalidades, trazendo rapidez em sua execução.|registroPenalidade|
-|Infracao| Classe representativa das infrações cometidas pelo aluno, mostrando etapas como sua descrição, data da infração cometida, por exemplo.|descricaoInfracao, dataInfracao, tipoInfracao, status.|
+|Infracao| Classe representativa das infrações cometidas pelo aluno, mostrando etapas como sua descrição, data da infração cometida, por exemplo.|descricaoInfracao, dataInfracao, tipoInfracao, status, hora.|
 |Historico| Classe responsável por guardar todo o histórico do aluno para devidas consultas quando necessário.| dadosAnteriores|
 |Notificacao| Classe resonsável pela notificação ao pai ou responsável.| Id_notificacao, Data, Status, Mensagem.|
 |Tipo Infracao| CLasse responsável pelo tipo específico da infracao, e esta classe ajuda a classe Infracao para melhor compreensão.| IdTipoInfracao, Descricao, Gravidade.|
@@ -40,6 +40,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Aluno| endereco| String(50)|Revela endereço do aluno.|Obrigatório|
 |Aluno| curso| String(30)| Revela curso do discente para melhor identificação.|---------|
 |Aluno| turno| String(10)| Mostra o turno em que o discente estuda também para melhor identificação.|----------|
+|Aluno| e-mail| String(50)| email do aluno|Obrigatório|
 |Servidor|nome| String(50)| Nome do servidor da instituição.|readOnly|88
 |Servidor|idServidor|Int|Identificação do servidor|único|
 |Servidor|email_Institucional| String(30)|Email da instituição que cada servidor possui.|-------|
@@ -75,5 +76,6 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Infracao|descricaoInfracao|String(50)| Descreve a infração que o aluno veio a cometer.|------|
 |Infracao|dataInfracao|Date|Data da infração cometida pelo aluno para um controle melhor de quando cada situação ocorreu.|------|
 |Infracao|tipoInfracao|String(20)| Revela o tipo de infração.|------|
-|Infracao|status|String(20)| Mostra o status da infração para que seja claro seu tramite a todos que precisam saber de seu respectivo andamento.|readOnly|
+|Infracao|status|String(20)| Mostra o status da infração para que seja claro seu tramite a todos que precisam saber de seu respectivo andamento.|----|
+|Infracao| Hora|Time| Mostra a hora exata da infracao cometida pelo aluno, sendo registrada pelo prof que presenciou a infracao cometida|Obrigatório|
 
