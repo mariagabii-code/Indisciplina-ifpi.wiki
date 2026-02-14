@@ -8,7 +8,7 @@ Existe uma demora até que os pais ou responsáveis pelo aluno fiquem cientes da
 |     |      |     
 |---|---|
 | O problema é | descrevendo o problema|
-|Existe um dado momento onde a demanda fica grande de ocorrências quando chega uma infração após a outra e também há à demora desta infração chegar aos pais ou responsáveis os informando do ocorrido em sala de aula.| A coordenação está cercada de infrações chegando uma após a outra, cometidas tantos pelos mesmos alunos ou não. Demora muito tempo até que está documentação que revela a infração cometida pelo aluno chegue em cada setor da Instituição para que estes tenham conhecimento do ocorrido e possam assinar e no final de tudo os pais ou responsáveis também tenham ciência do caso e possa comparar à reunião na Instituição de ensino.|
+|Existe um dado momento onde a demanda fica grande de ocorrências quando chega uma infração após a outra e também há à demora desta infração chegar aos pais ou responsáveis os informando do ocorrido em sala de aula.| A coordenação está cercada de infrações chegando uma após a outra, cometidas tantos pelos mesmos alunos ou não. Demora muito tempo até que está documentação que revela a infração cometida pelo aluno chegue em cada setor da Instituição para que estes tenham conhecimento do ocorrido e possam assinar e no final de tudo os pais ou responsáveis também tenham ciência do caso e possam comparar à reunião na Instituição de ensino.|
 |         |        |
 |---|---|
 | O que acontece | descrever o que afeta, quem afeta.|
@@ -20,33 +20,33 @@ Existe uma demora até que os pais ou responsáveis pelo aluno fiquem cientes da
 |          |          |
 |---|---|
 | Uma solução seria | descreva a sua solução. |
-|A solução que proponho estaria na criação de um software.| Neste software a coordenação teria total acesso ao sistema sem limitações para que a mesma pudesse formular a documentação da infração de forma on-line e ver qual tipo de advertência e punição. Os outros setores e os pais também teriam acesso ao sistema entretanto de forma limitada. Com a ajuda do software o coordenador poderia mandar por e-mail aos setores informando brevemente de forma simples sobre a infração que o aluno cometeu e que logo mais a documentação estaria com eles para que cada um realize sua tarefa o mais rápida possível já que estão cientes da situação e o pai também seria notificado no app que precisaria verificar em seu e-mail e whatsapp pois por lá a equipe pedagógica o enviou um documento breve enviado da coordenação para a mesma, que relataria da situação e que logo logo receberia uma documentação e que precisaria assinar. Quando este pai recebesse a documentação entregue pelo filho, ele confirmaria que recebeu e assinou, através de um botão no app, assim a coordenação estaria vendo que o envio da documentação realmente teve sucesso e assim não teria como haver problemas nas reuniões pois todos os pais foram avisados e assinaram.|
+|A solução que proponho estaria na criação de um software.| Neste software a coordenação teria total acesso ao sistema sem limitações para que a mesma pudesse formular a documentação da infração de forma on-line e ver qual tipo de advertência e punição. Os outros setores e os pais também teriam acesso ao sistema entretanto de forma limitada. Com a ajuda do software o coordenador poderia mandar uma documentação por e-mail aos setores informando brevemente de forma simples sobre a infração que o aluno cometeu e que logo mais a documentação estaria com eles para que cada um realize sua tarefa o mais rápido possível já que estão cientes da situação e o pai também seria notificado no app que precisaria verificar em seu e-mail e whatsapp pois por lá o sistema o enviou um documento breve que relataria da situação e que o mesmo poderia confirmar ciência pelo sistema, assim a coordenação estaria vendo que o pai/responsável está ciente e assim não teria como haver problemas nas reuniões pois todos os pais foram avisados.|
 
 
 ## 2.2 Problemas a serem resolvidos
 |      |      |
 |---|---|
 | Problema | Descrição |
-|A sobrecarga para a coordenação e a demora até a documentação ser entregue ao pai.| Demanda de um tempo até a documentação chegar ao seu destino e com isto outra infração ocorre, podendo ser do mesmo aluno até e assim uma pilha de papéis cresce e o coordenador se sobrecarrega com tantas infrações. Assim demora a primeira documentação relatando do ocorrido chegar ao pai e já avisando de uma possível penalidade ocorrer caso uma segunda infração aconteça.|
-|Muita burocracia                 | Este ritmo de a documentação ainda passar por cada setor.|
+|A sobrecarga para a coordenação e a demora do pai ser avisado.| Demanda de um tempo até a documentação chegar ao seu destino e com isto outra infração ocorre, podendo ser do mesmo aluno até e assim uma pilha de papéis cresce e o coordenador se sobrecarrega com tantas infrações. Assim demora a primeira documentação relatando do ocorrido chegar ao pai e já avisando de uma possível penalidade ocorrer caso uma segunda infração aconteça.|
+|Muita burocracia                 | O ritmo demorado de cada setor.|
 
 
 # 3. Descrição Da Parte Interessada e do Usuário
-Dentro das partes interessadas e os usuários estão a coordenação, equipe pedagógica, diretoria de ensino e os pais.
+Dentro das partes interessadas e os usuários estão a coordenação, pais/responsáveis, diretoria geral, diretoria de ensino, equipe pedagógica ou seja em sua maioria estão os servidores da Instituição.
 ## 3.1 Resumo das partes interessadas
 |       |        |         |
 |---|---|---|
 | Nome | Descrição | Função|
-| Equipe pedagógica| A equipe é um setor importante neste papel, a mesma ficaria sabendo do ocorrido de forma mais rápida| A equipe seria avisada quando o coordenador quisesse sobre a situação e assim quando fosse chegar até ela, a mesma executaria sua função neste papel enviando por e-mail e whatsapp a documentação breve formulada pela coordenação a ela, informando que logo o pai/responsável receberia a documentação que exigiria sua assinatura.|
-| Diretoria geral| A diretoria é mais importante ainda para que a punição ocorra futuramente.| A diretoria também seria avisada da situação e quando a documentação chegasse até ela para que a mesma venha a assinar, ela já saberia do que se trataria para se necessário executar a suspensão.|
-|Diretoria de ensino| A diretoria de ensino também têm um papel crucial neste processo, podendo executar qualquer advertência quando a documentação chegasse a ela.|
-|Pais| Os pais teriam conhecimento com mais rapidez sobre a situação do filho(a) | Os pais seriam notificados, veriam o e-mail e whatsapp e já estariam prontos para assinar a documentação e comparecer à reunião.|
+| Servidor-Equipe pedagógica| A equipe é um setor importante neste papel, a mesma ficaria sabendo do ocorrido de forma mais rápida| A equipe seria avisada pelo coordenador da situação para que realizam uma espécie acompanhamennto do aluno e apoiem a coordenação quanto as ações da mesma.|
+| Servidor-Diretoria geral| A diretoria é mais importante ainda para que a punição ocorra futuramente.| A diretoria também seria avisada da situação e quando a documentação chegasse até ela para que a mesma venha a assinar, ela já saberia do que se trataria para se necessário executar a suspensão de acordo com o que o sistema mostrou ao coordenador, a advertência necessária.|
+|Diretoria de ensino| A diretoria de ensino também têm um papel crucial neste processo, garantir através da situação informada a ela, que tudo está em seus devidos conformes.|
+|Pais| Os pais teriam conhecimento com mais rapidez sobre a situação do filho(a) | Os pais seriam notificados, veriam o e-mail e whatsapp e já estariam prontos para comparecer à reunião, já que confirmaram ciência.|
 ## 3.2 Resumo dos Usuários
 Aqui abaixo há uma descrição simples do usuário que realmente usaria o sistema.
 |         |          |
 |---|---|
 |Nome| Descrição|
-| A coordenação| Mesmo que o pai do aluno use um botão dentro do sistema para confirmar o recebimento da documentação, a coordenação é quem estaria usando o sistema sempre e teria total controle da situação e do caminho da documentação|
+| A coordenação| Mesmo que o pai do aluno use um botão dentro do sistema para confirmar ciência, a coordenação é quem estaria usando o sistema sempre e teria total controle da situação e do caminho da documentação.|
 # 4.  Visão Geral do Produto
 Com ajuda deste software as demandas quanto as infrações na Instituição poderiam ser solucionadas de forma mais rápida.
 ## 4.1 Perspectiva do Produto
@@ -54,18 +54,21 @@ O software visa trazer leveza ao trabalho da coordenação quanto as demandas qu
 ## 4.2 Resumo dos Recursos
 Com este sistema haveria os registros da ocorrência, seus tipos fornecidos pelo sistema, notificações aconteceriam, o coordenador teria uma visão ampla da tramitação da documentação e haveria uma comprovação de que os pais estão cientes da situação.
 # 5. Recursos do Produto(Funcionalidades)
+OBS: As funções relatar ocorrência, mostrar evidências, orientar aluno, dar feedback e receber feedback, não são funcionalidades do sistema, são etapas que ocorrem antes do registro da infração no sistema e seus futuros procedimentos. Estas etapas citadas, estão no diagrama de caso de uso para melhor compreensão quanto o caminho do início onde o aluno quebra uma regra até ser penalizado.
 |         |         |
 |---|---|
 |Recursos |Descrição|
-|Manter a infração| O coordenador terá total poder de manutenção do documento da infração e saberia seu tipo através do sistema e antes dele passar a documentação adiante, o sistema avisaria os setores com notificação também por e-mail, relatando brevemente sobre o respectivo aluno e seu caso.|
-|Receber documento breve| Diretoria geral, diretoria de ensino, e equipe pedagógica|
-|Avisar da ocorrência| Pais ou responsáveis receberão uma notificação por e-mail e uma mensagem de texto por whatsapp feita pela equipe pedagógica.|
-|Visualizar a tramitação da infração| O coordenador pode controlar o fluxo da documentação.|
-|Confirmar ciência da infração| O pai poderia clicar em um botão confirmando que já sabe da situação e que precisaria comparecer à escola, pois nada garantiria que o pai recebeu a documentação pelo aluno e aluno também poderá confirmar se também está ciente.|
-|Dar feedback| O coordenador dará o feedback da situação do aluno ao professor que relatou o que aconteceu|
-|Orientar Aluno| O coordenador fará a orientação ao aluno caso veja que somente uma orientação pode resolver em vez de uma penalidade aplicada.|
-|Relatar Ocorrência| O professor(a) fará um relatório de uma infração cometida do aluno ao coordenador|
-|Receber feedback| O professor(a) receberá um feedback da coordenação informando se a situação já foi resolvida.|
+|Registrar Infração| O coordenador registra a infração cometida pelo aluno no sistema.|
+|Anexar Evidencias| O coordenador anexa no sistema as provas dadas pelo docente que comprovam que o aluno realmente violou as regras.|
+|Avisar da Infração| O coordenador com ajuda do sistema fará com que os pais recebam um e-mail e uma mensagem de texto no whatsapp informando da situação de seu filho(a).|
+|Receber documento| Os demais servidores serão avisados da situação do aluno.|
+|Receber notificação| Pai/responsável sendo informado da situação.|
+|Confirmar ciência| Pai/responsável confirma ciência da situação. Obs: Aqui o aluno também tem confirmação de ciência porém esta confirmação ocorre quando o coordenador o orienta, caso o aluno seja menor de idade. Mas se porventura o aluno for maior de idade, a forma de notificação e confirmação é a mesma que é executada ao pai quando o filho é menor de idade.
+|Visualizar Tramitação| O coordenador possui total controle da tramitação da situação no sistema sem limitações.|
+|Analisar Infração | Com ajuda do sistema, fica mais fácil analisar a infração cometida pelo aluno. |
+|Definir Advertencia| O sistema com base nos dados que foram passados para ele, dará uma sugestão de advertência com base na situação do aluno ao coordenador.|
+|Assinar digitalmente| A diretoria geral poderia assinar de forma digital a documentação dada pelo coordenador já com a advertência selecionada e analisada pelo sistema para que a penalidade ocorra.|
+|Aplicar penalidade| O coordenador aplica a penalidade com base na documentação assinada pela diretoria geral.|
 # 6. Casos de Uso
 A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
 ## 6.1 Diagramas de Caso De Uso
@@ -77,20 +80,24 @@ A seção 6 apresenta o diagrama de caso de uso e seu fluxo.
 
 
 ## 6.2 Fluxos de Caso de Uso 
-A coordenação mantém a infração no sistema, ele com ajuda do sistema faz o cadastro do aluno e o próprio sistema revela qual a infração cometida, identifica qual tipo de advertência o aluno dever receber. A coordenação faz o registro desta ocorrência no SUAP com suas descrições. Neste momento, o coordenador faz o envio de um documento breve relatando que aluno cometeu tal infração para a diretoria geral, a de ensino e equipe pedagógica. Todos estes setores saberiam da situação e os mesmos já se preparavam para quando o documento oficial que relata a situação chegassem a eles, não demorariam em executar seus papéis. Quando a equipe pedagógica recebesse o documento breve enviado pela coordenação, ela o enviaria ao pai/responsável avisando assim da ocorrência e o pai/responsável do aluno confirmaria ciência da infração através de um botão do software e o coordenador saberia que o documento realmente foi entregue ao pai e que ele está ciente e não haveria como dizer que não sabia da situação. E a todo momento, o coordenador visualizaria a tramitação da documentação.
+Servidor-Coordenador: registra infração, anexa evidencias, avisa da infracão(com ajuda do sistema).
+Servidor-equipe pedagógica, diretoria geral, diretoria de ensino: Recebem documento.
+Servidor-coordenador: visualiza a tramitação, analisa infração, define advertência(com ajuda do sistema).
+Servidor-Diretoria geral: Assina de forma digital a documentação para que a advertência ocorra.
+Servidor-Coordenador: Aplica a penalidade depois que a documentação é assinada.
 
 # 7. Restrições
-O sistema só funcionaria com acesso a internet, não seria um software complicado de usar mais sim simples pois o problema precisa ser solucionado o mais rápido possível.
+O sistema só funcionaria com acesso a internet, não seria um software complicado de usar mas sim simples pois o problema precisa ser solucionado o mais rápido possível.
 
 ## 7.1 Restrições de Design
-Sistema simples, nem todos que acessam podem acessar todas as áreas exceto pela coordenação, teria o botão de confirmação para os pais confirmarem de fácil acesso.
+Sistema simples, nem todos que acessam podem acessar todas as áreas exceto pela coordenação. Sistema desenvolvido pelo menos em Python, deve permitir manutenção quando necessário.
 ## 7.2 Restrições de Segurança 
 Dados de quem acessa precisam ser criptografados, nem todos acessam certas regiões do software e o acesso só é feito por CPF e senha.
 ## 7.3 Restrições de Metodologia(Processos e Ferramentas)
 Todas as etapas do projeto precisam ser documentadas, feitas no papel para depois serem implementadas, sua implementação seria em uma linguagem fácil para não perder tanto tempo em sua criação justamente pela necessidade de seu uso e o coordenador terá acesso total.
 
 # 8. Fluxo do Processo
-O coordenador toma conhecimento da infração e a identifica, faz o registro da mesma, os setores saberão da situação, o coordenador terá total controle da tramitação da documentação e de sua quantidade, principalmente se feita por o mesmo aluno e a equipe pedagógica por fim avisaria ao pai enviando por e-mal e whatsapp o documento breve formulado pela coordenação.!
+O docente relata a ocorrência ao coordenador e mostra evidencias que comprovam que o aluno realmente cometeu uma infração. O coordenador conversa com o aluno afim de o orientar para que o mesmo não venha cometer mais uma infração e piorar sua situação, recebendo uma advertência. Enquanto isso o docente espera um feedback da situação e o mesmo o recebe pelo coordenador informado que conversou com o aluno e o mesmo tem total ciência de sua situação. O tempo passa e o aluno quebra regras e o coordenador registra a infração cometida pelo aluno no sistema, junto anexa as evidências dadas pelo professor e com ajuda do sistema avisa da infração aos pais/responsáveis por e-mail e whatsapp e os mesmos, entram no sistema e confirmam ciência e comparecem à reunião e lá é avisado de uma possível aplicação de penalidade. Os outros servidores que são muito importantes neste processo, recebem documentação mandada pelo coordenador para que já estejam sabendo da situação e quando a mesma passar por seus setores, cada um execute suas respectivas funções. Enquanto isso, o coordenador tem total controle da tramitação da situação no sistema, o mesmo analisa a infração cometida junto com o sistema, e é definido a advertência que deve ser aplicada ao aluno, o sistema com todas as informações dadas a ele, indica qual deve ser a advertência. A diretoria assina digitalmente esta documentação gerada pelo sistema e após isso, o coordenador aplica a penalidade.
 
 
 
